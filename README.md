@@ -24,8 +24,8 @@ omplete the velocity diagram.
 
 
 
-### Name:Mukeshwaran T
-### Register Number: 26016869
+### Name:Kumaravel.R
+### Register Number: 26010407
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
